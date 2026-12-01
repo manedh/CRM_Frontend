@@ -1,0 +1,1 @@
+import {useI18n} from '../../i18n/I18nContext'; import {Inbox} from 'lucide-react'; export function EmptyState({title='Nothing here yet',message,action,icon:Icon=Inbox}){const {t}=useI18n();return <div className="state"><Icon size={28}/><div className="state-title">{t(title)}</div>{message&&<div>{t(message)}</div>}{action}</div>}

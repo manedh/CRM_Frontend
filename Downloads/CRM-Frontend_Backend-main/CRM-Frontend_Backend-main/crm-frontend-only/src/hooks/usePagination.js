@@ -1,0 +1,1 @@
+import {useQueryParams} from './useQueryParams'; export function usePagination(defaults={}){const[params,update,reset]=useQueryParams(defaults);return{params,update,reset,setPage:page=>update({page},{resetPage:false}),setSize:size=>update({size,page:0},{resetPage:false}),setSort:sort=>update({sort,page:0},{resetPage:false})}}

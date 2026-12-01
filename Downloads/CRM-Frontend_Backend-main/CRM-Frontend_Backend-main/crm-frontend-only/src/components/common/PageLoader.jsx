@@ -1,0 +1,1 @@
+import {Skeleton} from './Loader'; export function PageLoader(){return <div className="stack"><div className="skeleton" style={{height:26,width:240}}/><div className="kpi-grid">{[1,2,3,4].map(i=><div key={i} className="card"><Skeleton rows={2}/></div>)}</div><div className="card"><Skeleton rows={8} cols={4}/></div></div>}

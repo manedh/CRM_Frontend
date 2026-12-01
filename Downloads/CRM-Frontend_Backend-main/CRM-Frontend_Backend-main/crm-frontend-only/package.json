@@ -1,0 +1,40 @@
+{
+  "name": "crm-frontend-only",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "start": "vite --host 0.0.0.0 --port 3000",
+    "build": "vite build",
+    "test": "node --test --test-concurrency=1",
+    "test:lead-import": "node --test test/leadImport.test.js",
+    "test:lead-status-history": "node --test test/leadStatusHistory.test.js",
+    "test:lead-edit-status": "node --test test/leadEditStatus.test.js",
+    "test:lead-selection": "node --test test/leadSelection.test.js",
+    "test:employee-registration": "node --test test/employeeRegistration.test.js",
+    "test:employee-delete": "node --test test/employeeDelete.test.js",
+    "test:customer-archive": "node --test test/customerArchive.test.js",
+    "preview": "vite preview",
+    "test:smoke": "node e2e/live-smoke.mjs",
+    "test:e2e": "node e2e/super-admin.mjs"
+  },
+  "dependencies": {
+    "@hookform/resolvers": "^3.9.0",
+    "@tanstack/react-query": "^5.59.0",
+    "axios": "^1.7.7",
+    "lucide-react": "^0.453.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "react-hook-form": "^7.53.0",
+    "react-router-dom": "^6.27.0",
+    "recharts": "^2.13.0",
+    "xlsx": "^0.18.5",
+    "zod": "^3.23.8"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.3.3",
+    "playwright-core": "1.64.1",
+    "vite": "^5.4.10"
+  }
+}

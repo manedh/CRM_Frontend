@@ -1,0 +1,1 @@
+import {Outlet} from 'react-router-dom'; import {usePermission} from '../hooks/usePermission'; import {EmptyState} from '../components/common/EmptyState'; export function PermissionRoute({perm}){const{can}=usePermission();return can(perm)?<Outlet/>:<EmptyState title="Access denied" message="You do not have permission to view this page."/>}

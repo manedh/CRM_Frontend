@@ -1,0 +1,1 @@
+export function calculateAgeDisplay({ageHours,createdAt}={}){const h=ageHours??(createdAt?(Date.now()-new Date(createdAt).getTime())/36e5:null);if(h===null||Number.isNaN(h))return'—';if(h<1)return'<1h';if(h<24)return`${Math.floor(h)}h`;return`${Math.floor(h/24)}d`}

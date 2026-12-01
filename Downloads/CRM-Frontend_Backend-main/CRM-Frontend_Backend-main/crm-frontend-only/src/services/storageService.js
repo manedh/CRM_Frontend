@@ -1,0 +1,1 @@
+const safe=s=>({get:k=>{try{return JSON.parse(s.getItem(k))}catch{return s.getItem(k)}},set:(k,v)=>s.setItem(k,JSON.stringify(v)),remove:k=>s.removeItem(k)}); export const storageService={session:safe(sessionStorage),local:safe(localStorage)};

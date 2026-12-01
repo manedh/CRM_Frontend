@@ -1,0 +1,4 @@
+import {useI18n} from '../../i18n/I18nContext';
+export function Tabs({tabs,active,onChange}){const {t}=useI18n();return <div className="tabs">{tabs.map(tab=><button key={tab.key} className={`tab ${active===tab.key?'active':''}`} onClick={()=>onChange(tab.key)}>{t(tab.label)}{tab.count!==undefined&&<span className="tab-count">{tab.count}</span>}</button>)}</div>}
+export function Card({title,actions,children,flush,testId}){const {t}=useI18n();return <section className="card" data-testid={testId}>{(title||actions)&&<div className="card-head"><h3 className="card-title">{t(title)}</h3>{actions&&<div className="row">{actions}</div>}</div>}<div className={`card-body ${flush?'flush':''}`}>{children}</div></section>}
+export function KeyValue({items}){const {t}=useI18n();return <dl className="kv">{items.map(([k,v])=><div key={k}><dt>{t(k)}</dt><dd>{typeof v==='boolean'?t(v?'Yes':'No'):['Status','Role','Priority'].includes(k)?t(v):v??'\u2014'}</dd></div>)}</dl>}
